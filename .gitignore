@@ -1,0 +1,29 @@
+# Entornos virtuales
+venv/
+.venv/
+airflow/venv/
+
+# Airflow interno
+airflow/
+logs/
+airflow.db
+airflow.cfg
+
+# DBT outputs
+dbt_medallion/target/
+dbt_medallion/logs/
+
+# DuckDB files
+*.duckdb
+
+#  Dataset crudos o generados 
+data/raw/*
+data/silver/*
+data/gold/*
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos del sistema
+.DS_Store

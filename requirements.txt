@@ -1,0 +1,5 @@
+apache-airflow==2.9.1
+pandas
+duckdb
+dbt-core
+dbt-duckdb
